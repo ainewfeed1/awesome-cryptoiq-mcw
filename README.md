@@ -222,6 +222,7 @@ A curated list of awesome blockchain, cryptocurrency and fintech resources. Earl
 * [Forklog](http://forklog.net/)
 * [The Merkle](http://themerkle.com/)
 * [Zero Block](https://zeroblock.com/)
+* [Mooncatcher Wire](https://www.mooncatcherwire.com/) - Free live crypto news wire that ranks top stories by market impact.
 
 ## Newsletters
 
